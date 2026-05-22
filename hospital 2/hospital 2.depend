@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1734771325 source:c:\users\hp\desktop\hospital 2\main.c
+	<stdio.h>
+	<string.h>
+
